@@ -1,0 +1,77 @@
+/* POS look: colours, radii and font follow a restaurant point-of-sale design (Poppins, blue palette). */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.stApp, .stApp p, .stApp label, .stApp button, .stApp input, .stApp summary, .stMarkdown div, .stMarkdown span {
+    font-family: 'Poppins', sans-serif;
+}
+.stApp { background: #F5F9FC; color: #030F1B; }
+.block-container { padding: 0.8rem 1rem 1rem 1rem; max-width: 100%; }
+header[data-testid="stHeader"] { background: transparent; }
+/* The transparent top toolbar overlaps the category tabs: let clicks pass through it, except on its own buttons */
+header[data-testid="stHeader"], .stAppToolbar { pointer-events: none; }
+header[data-testid="stHeader"] button, header[data-testid="stHeader"] a, .stAppToolbar button { pointer-events: auto; }
+
+/* Ticket */
+.st-key-ticket { background: #FFFFFF; border: 1px solid #CFDAE7; border-radius: 8px; padding: 14px; }
+.order-head { font-size: 20px; font-weight: 600; color: #0E3C6C; line-height: 1.2; }
+.order-head span { color: #09A7E0; }
+.order-sub { font-size: 13px; color: #697586; }
+.empty-ticket { padding: 18px 0; }
+.ctx-pill { display: inline-block; background: #E6F6FC; color: #0E3C6C; border-radius: 999px; padding: 2px 10px;
+            font-size: 12px; margin-top: 4px; }
+.line { display: flex; justify-content: space-between; font-size: 15px; font-weight: 500; color: #030F1B; padding-top: 6px; }
+.line.ai { color: #6941C6; }
+.row-pill { display: flex; justify-content: space-between; background: #FFFFFF; border: 0.5px solid #CDD5DF;
+            border-radius: 14px; padding: 8px 14px; font-size: 15px; color: #4B5565; margin-top: 6px; }
+.row-pill b { color: #030F1B; font-weight: 500; }
+.total-pill { display: flex; justify-content: space-between; background: #EBF1F6; border-radius: 16px; padding: 10px 14px;
+              font-size: 20px; font-weight: 500; color: #030F1B; margin: 8px 0; }
+.chip { display: inline-block; background: #EEF2F6; color: #4B5565; border-radius: 999px; padding: 1px 9px;
+        font-size: 12px; margin: 2px 4px 2px 0; }
+.chip.warn { background: #FFF4E5; color: #B54708; }
+div[class*="st-key-minus_"] button, div[class*="st-key-plus_"] button {
+    min-height: 30px; height: 30px; padding: 0 6px; border-radius: 10px; border: 1px solid #CFDAE7;
+    background: #FFFFFF; color: #114B87;
+}
+
+/* Action buttons */
+.st-key-ai_btn button, .st-key-send_btn button, .st-key-new_btn button {
+    height: 84px; border-radius: 20px; border: none; color: #FFFFFF; font-size: 16px; font-weight: 500;
+}
+.st-key-ai_btn button p, .st-key-send_btn button p, .st-key-new_btn button p {
+    white-space: normal; line-height: 1.25; font-size: 15px;
+}
+.st-key-ai_btn button { background: #6941C6; }
+.st-key-send_btn button { background: #09A7E0; }
+.st-key-new_btn button { background: #114B87; }
+.st-key-ai_btn button:hover, .st-key-send_btn button:hover, .st-key-new_btn button:hover { color: #FFFFFF; filter: brightness(1.08); }
+.st-key-send_btn button:disabled, .st-key-ai_btn button:disabled { background: #CDD5DF; color: #697586; }
+
+/* Category tabs (each tab also gets a coloured left border, set in app.py) */
+div[class*="st-key-cat_"] button {
+    height: 56px; border-radius: 16px; background: #FFFFFF; border: 1px solid #CFDAE7; color: #030F1B; font-weight: 500;
+}
+div[class*="st-key-cat_"] button p { font-size: 15px; }
+
+/* Dish cards */
+div[class*="st-key-dish_"] button {
+    height: 108px; width: 100%; background: #FFFFFF; border: 1px solid #CFDAE7; border-radius: 20px;
+    justify-content: flex-start; align-items: flex-start; text-align: left; padding: 12px 14px; color: #030F1B;
+}
+div[class*="st-key-dish_"] button:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, .15); border-color: #CFDAE7; color: #030F1B; }
+div[class*="st-key-dish_"] button p { font-size: 15px; font-weight: 600; text-align: left; }
+div[class*="st-key-dish_"] button:disabled { background: #E9EAEB; color: #697586; }
+
+/* AI recommendations */
+.st-key-ai_panel { background: #F6F2FF; border: 1px solid #D9CCF5; border-radius: 20px; padding: 14px 16px; }
+.ai-title { font-size: 18px; font-weight: 600; color: #6941C6; }
+.ai-line { font-size: 15px; color: #030F1B; font-style: italic; margin: 4px 0 8px 0; }
+div[class*="st-key-pickcard_"] { background: #FFFFFF; border: 1px solid #CFDAE7; border-radius: 20px; padding: 12px; }
+.badge { display: inline-block; background: #E6F6FC; color: #0E3C6C; border-radius: 999px; padding: 2px 10px;
+         font-size: 12px; font-weight: 500; }
+.pick-name { font-size: 16px; font-weight: 600; color: #030F1B; margin-top: 6px; line-height: 1.25; }
+.pick-price { font-size: 14px; font-weight: 600; color: #114B87; }
+.pick-why { font-size: 13px; color: #030F1B; margin-top: 6px; }
+.pick-evidence { font-size: 11.5px; color: #697586; margin-top: 3px; }
+div[class*="st-key-pick_"] button { border-radius: 14px; background: #6941C6; color: #FFFFFF; border: none; }
+div[class*="st-key-pick_"] button:hover { color: #FFFFFF; filter: brightness(1.08); }

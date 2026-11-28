@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.env
+
+# written while the app runs (python -m data.generate resets the data)
+data/check_log.csv
+
+# personal files, not part of the project
+COURSE_KNOWLEDGE.md
+presentation_brief.md
+presentation_screenshots/
+submissions/

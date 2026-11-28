@@ -1,0 +1,46 @@
+item_id,name,category,price,margin,allergens,tags
+B01,Shakshuka,breakfast,7.5,0.7,egg,breakfast|vegetarian
+B02,Manakish Zaatar,breakfast,4.0,0.8,gluten|sesame,breakfast|vegetarian
+B03,Pancake Stack,breakfast,8.0,0.72,gluten|egg|dairy,breakfast|vegetarian|sweet
+B04,Avocado Toast,breakfast,9.0,0.65,gluten,breakfast|vegan
+S01,Hummus,starter,5.0,0.8,sesame,vegan|sharing
+S02,Fattoush,starter,6.0,0.78,gluten,vegan
+S03,Chicken Wings,starter,8.5,0.6,,sharing|spicy
+S04,Mozzarella Sticks,starter,7.0,0.68,gluten|dairy,vegetarian|sharing
+S05,Lentil Soup,starter,5.5,0.78,,vegan|warming|lebanese
+S06,Mezze Platter,starter,16.0,0.7,sesame|gluten,vegetarian|sharing|platter
+M01,Classic Burger,main,13.0,0.62,gluten|dairy,burger
+M02,Chicken Burger,main,12.0,0.63,gluten|egg,burger
+M03,Veggie Burger,main,12.0,0.66,gluten,burger|vegetarian
+M04,Margherita Pizza,main,11.0,0.75,gluten|dairy,pizza|vegetarian
+M05,Pepperoni Pizza,main,13.0,0.72,gluten|dairy,pizza
+M06,Penne Arrabbiata,main,11.5,0.76,gluten,pasta|vegan|spicy
+M07,Fettuccine Alfredo,main,13.5,0.72,gluten|dairy,pasta|vegetarian|warming
+M08,Grilled Salmon,main,21.0,0.55,fish,healthy
+M09,Ribeye Steak,main,28.0,0.5,,premium
+M10,Chicken Caesar Salad,main,12.5,0.68,gluten|egg|dairy|fish,healthy|salad|fresh
+M11,Shish Taouk Plate,main,13.0,0.65,dairy,lebanese
+M12,Family Grill Platter,main,45.0,0.58,dairy,sharing|platter|lebanese
+D01,French Fries,side,4.0,0.85,,vegan
+D02,Onion Rings,side,5.0,0.82,gluten,vegetarian
+D03,Garlic Bread,side,4.5,0.83,gluten|dairy,vegetarian
+D04,Mashed Potatoes,side,4.5,0.8,dairy,vegetarian|warming
+D05,Side Salad,side,4.0,0.8,,vegan|healthy|fresh
+D06,Sweet Potato Fries,side,5.5,0.8,,vegan
+R01,Soft Drink,drink,2.5,0.9,,cold
+R02,Fresh Lemonade,drink,4.0,0.85,,cold|fresh
+R03,Iced Latte,drink,4.5,0.8,dairy,cold|coffee
+R04,Mint Iced Tea,drink,3.5,0.88,,cold|fresh
+R05,Sparkling Water,drink,3.0,0.85,,cold
+R06,Fresh Orange Juice,drink,4.5,0.75,,cold|fresh|breakfast
+R07,Jallab,drink,4.0,0.84,,cold|lebanese|fresh
+E01,Chocolate Fondant,dessert,7.0,0.75,gluten|egg|dairy,sweet|warming
+E02,Cheesecake,dessert,6.5,0.74,gluten|egg|dairy,sweet
+E03,Knefeh,dessert,6.0,0.72,gluten|dairy,sweet|lebanese|warming
+E04,Fruit Salad,dessert,5.0,0.7,,vegan|healthy|fresh
+E05,Ice Cream (3 scoops),dessert,5.5,0.78,dairy,sweet|cold
+C01,Espresso,coffee,2.5,0.9,,hot|coffee
+C02,Cappuccino,coffee,4.0,0.85,dairy,hot|coffee
+C03,Turkish Coffee,coffee,3.0,0.88,,hot|coffee|lebanese
+C04,Hot Chocolate,coffee,4.5,0.82,dairy,hot|sweet|warming
+C05,Sahlab,coffee,5.0,0.8,dairy,hot|lebanese|warming

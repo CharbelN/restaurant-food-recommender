@@ -1,0 +1,17 @@
+[project]
+name = "restaurant-food-recommender"
+version = "1.0.0"
+description = "AI food recommendation at the restaurant point of sale (machine learning + LLM with evidence)"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "N"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
